@@ -84,8 +84,16 @@ A collection of Python applications, including:
 ---
 ---
 
+---
+
 ### 🤝 Let's Connect!
 
-I'm always interested in learning, collaborating, and exploring new opportunities in technology.
+I'm open to connecting with fellow developers, collaborating on projects, and exploring opportunities in software development.
+
+📧 **Email:** asnayousef16@gmail.com
+
+💼 **LinkedIn:** www.linkedin.com/in/asna-yousef-0710
+
+💻 **GitHub:** [AsnaNY](https://github.com/AsnaNY)
 
 Thanks for visiting my profile! 😊
