@@ -74,6 +74,15 @@ A collection of Python applications, including:
 - Full Stack Python (Python & Django) – Techmindz
 
 ---
+---
+
+### 📊 GitHub Statistics
+
+![Asna's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AsnaNY&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AsnaNY&layout=compact&theme=default)
+---
+---
 
 ### 🤝 Let's Connect!
 
